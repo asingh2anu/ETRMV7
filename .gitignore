@@ -1,1 +1,23 @@
 git commit -m "Remove env from repo and ignore going forward"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# IDE / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# DB / caches
+chroma_db/chroma.sqlite3
+~$chroma.sqlite3
+
+# local/unwanted folders
+NEW)
+tore .
