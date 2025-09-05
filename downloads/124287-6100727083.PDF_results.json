@@ -1,0 +1,340 @@
+{
+  "status": "success",
+  "filename": "124287-6100727083.PDF",
+  "template": "BOL",
+  "quality_score": "100.00%",
+  "selected_fields": [
+    "Terminal",
+    "ModeOfTransport",
+    "InvoiceNumber",
+    "DestinationState",
+    "DriverLicense",
+    "Notes",
+    "ShipperNameAddress",
+    "PurchaseOrderNumber",
+    "HazmatInformation",
+    "DocumentRefNumber",
+    "OriginState",
+    "ConsigneeNameAddress",
+    "SealNumber",
+    "BillTo",
+    "TaxInfo",
+    "CarrierSCAC",
+    "DriverName",
+    "CommodityCode",
+    "ProductDetails",
+    "NetGallons",
+    "Temperature",
+    "HazardClass",
+    "ShippersBOLNo",
+    "UNHazmatCode",
+    "Destination",
+    "State",
+    "Country",
+    "Gravity",
+    "ShippingDate",
+    "UNNumber",
+    "GrossGallons",
+    "CarrierName",
+    "Origin",
+    "BatchNumber",
+    "LoadDate",
+    "ArrivalDate",
+    "FreightTerm",
+    "VehicleNumber",
+    "ContainerNumber",
+    "BillOfLadingDate"
+  ],
+  "extraction_results": {
+    "filename": "124287-6100727083.PDF",
+    "template": "BOL",
+    "extracted_data": {
+      "Terminal": "Batch # : CRM-0625-BUR",
+      "ModeOfTransport": "Rail Car",
+      "InvoiceNumber": "Delivery Number",
+      "DestinationState": "Department of Transportation.",
+      "DriverLicense": "Department of Transportation.",
+      "Notes": "3",
+      "ShipperNameAddress": "CALUMET REFINING, LLC",
+      "PurchaseOrderNumber": "Delivery Number",
+      "UNNumber": "0001 TILX354166 677334 333 331 335",
+      "HazardClass": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+      "HazmatInformation": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+      "DocumentRefNumber": "Batch # : CRM-0625-BUR",
+      "OriginState": "Montana Renewables, LLC",
+      "ConsigneeNameAddress": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "SealNumber": [
+        "Stage",
+        "Truck",
+        "ID",
+        "Container",
+        "ID",
+        "Rail",
+        "Car",
+        "ID",
+        "Seal",
+        "Number"
+      ],
+      "BillTo": "Straight Bill of Lading (Not Negotiable)",
+      "TaxInfo": "for transportation according to the",
+      "CarrierSCAC": "N/A",
+      "DriverName": "0082169740",
+      "CommodityCode": "described, packaged, marked and transportation of this commodity",
+      "ProductDetails": "described, packaged, marked and transportation of this commodity",
+      "NetGallons": "3",
+      "Temperature": "Load Temperature : 85.0 F",
+      "ShippersBOLNo": "6100727083",
+      "UNHazmatCode": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+      "Destination": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "State": "Department of Transportation.",
+      "Country": "3",
+      "Gravity": "48.2 API",
+      "ShippingDate": "Delivery Number",
+      "GrossGallons": "Gross volume : 29,482.000 UGL",
+      "CarrierName": "N/A",
+      "Origin": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+      "BatchNumber": "Batch",
+      "LoadDate": "06-07-2025",
+      "ArrivalDate": "05-06-2025",
+      "FreightTerm": "Shipper Carrier Customer This is to certify that the above named Carrier certifies that the truck supplied for Delivery Receipt: Received in good order.",
+      "VehicleNumber": "Department of Transportation.",
+      "ContainerNumber": "Stage Truck ID Container ID Rail Car ID Seal Number",
+      "BillOfLadingDate": "07-06-2025"
+    }
+  },
+  "validation_results": {
+    "ok": false,
+    "file": "124287-6100727083.PDF",
+    "issues": [
+      {
+        "error": "Failed to read Excel: Worksheet named 'Sheet1' not found"
+      },
+      {
+        "error": "No matching FileName row for '124287-6100727083.PDF'"
+      },
+      {
+        "field": "UNNumber",
+        "extracted": "0001 TILX354166 677334 333 331 335",
+        "actual": "UN1234",
+        "similarity": 0,
+        "reason": "pattern_mismatch"
+      },
+      {
+        "field": "HazardClass",
+        "extracted": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+        "actual": "Class3",
+        "similarity": 0,
+        "reason": "pattern_mismatch"
+      },
+      {
+        "field": "ShipperNameAddress",
+        "extracted": "CALUMET REFINING, LLC",
+        "actual": "address-like",
+        "similarity": 0,
+        "reason": "weak_address_signal"
+      },
+      {
+        "field": "DriverLicense",
+        "extracted": "Department of Transportation.",
+        "actual": "alnum-ish",
+        "similarity": 0,
+        "reason": "looks_invalid"
+      },
+      {
+        "field": "VehicleNumber",
+        "extracted": "Department of Transportation.",
+        "actual": "alnum-ish",
+        "similarity": 0,
+        "reason": "looks_invalid"
+      },
+      {
+        "field": "DocumentRefNumber",
+        "extracted": "Batch # : CRM-0625-BUR",
+        "actual": "alnum-ish",
+        "similarity": 0,
+        "reason": "looks_invalid"
+      },
+      {
+        "field": "SealNumber",
+        "extracted": "['Stage', 'Truck', 'ID', 'Container', 'ID', 'Rail', 'Car', 'ID', 'Seal', 'Number']",
+        "actual": "alnum-ish",
+        "similarity": 0,
+        "reason": "looks_invalid"
+      },
+      {
+        "field": "InvoiceNumber",
+        "extracted": "Delivery Number",
+        "actual": "alnum-ish",
+        "similarity": 0,
+        "reason": "looks_invalid"
+      }
+    ],
+    "matches": [
+      {
+        "field": "ShippersBOLNo",
+        "extracted": "6100727083",
+        "actual": null,
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_id_length"
+      },
+      {
+        "field": "ShippersBOLNo",
+        "extracted": "6100727083",
+        "actual": "124287-6100727083.PDF",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_filename_contains_id"
+      },
+      {
+        "field": "BillOfLadingDate",
+        "extracted": "07-06-2025",
+        "actual": null,
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_date_plausible"
+      },
+      {
+        "field": "LoadDate",
+        "extracted": "06-07-2025",
+        "actual": null,
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_date_plausible"
+      },
+      {
+        "field": "UNNumber",
+        "extracted": "0001 TILX354166 677334 333 331 335",
+        "actual": "UN1234",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern"
+      },
+      {
+        "field": "HazardClass",
+        "extracted": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+        "actual": "Class3",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern"
+      },
+      {
+        "field": "MOT/ModeOfTransport",
+        "extracted": "Rail Car",
+        "actual": "one of MOT_ENUM",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_enum"
+      },
+      {
+        "field": "Temperature",
+        "extracted": "Load Temperature : 85.0 F",
+        "actual": "plausible range",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_range"
+      },
+      {
+        "field": "Origin",
+        "extracted": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+        "actual": "address-like",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_address_heuristic"
+      },
+      {
+        "field": "Destination",
+        "extracted": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+        "actual": "address-like",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_address_heuristic"
+      },
+      {
+        "field": "ConsigneeNameAddress",
+        "extracted": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+        "actual": "address-like",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_address_heuristic"
+      },
+      {
+        "field": "ShipperNameAddress",
+        "extracted": "CALUMET REFINING, LLC",
+        "actual": "address-like",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_address_heuristic"
+      },
+      {
+        "field": "MOT_vs_ModeOfTransport",
+        "extracted": "Rail Car",
+        "actual": "Rail Car",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_cross_field"
+      },
+      {
+        "field": "DriverLicense",
+        "extracted": "Department of Transportation.",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern_loose"
+      },
+      {
+        "field": "VehicleNumber",
+        "extracted": "Department of Transportation.",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern_loose"
+      },
+      {
+        "field": "BatchNumber",
+        "extracted": "Batch",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": true,
+        "strategy": "rule_pattern_loose"
+      },
+      {
+        "field": "DocumentRefNumber",
+        "extracted": "Batch # : CRM-0625-BUR",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern_loose"
+      },
+      {
+        "field": "SealNumber",
+        "extracted": "['Stage', 'Truck', 'ID', 'Container', 'ID', 'Rail', 'Car', 'ID', 'Seal', 'Number']",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern_loose"
+      },
+      {
+        "field": "InvoiceNumber",
+        "extracted": "Delivery Number",
+        "actual": "alnum-ish",
+        "similarity": 100,
+        "pass": false,
+        "strategy": "rule_pattern_loose"
+      }
+    ],
+    "status": {
+      "ready": false,
+      "path": "C:\\Users\\RT\\OneDrive - RandomTrees\\Desktop\\V8\\ETRMV5\\data\\ETRM_Actual vs Extracted values 1.xlsx",
+      "sheet": "Sheet1",
+      "rows": 0,
+      "columns": []
+    }
+  },
+  "autocorrect_results": [
+    {
+      "error": "Autocorrection failed: expected string or bytes-like object"
+    }
+  ],
+  "feedback": {}
+}

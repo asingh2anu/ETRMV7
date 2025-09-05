@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\RT\OneDrive - RandomTrees\Desktop\V8.1\ETRMV5\main.py", line 882, in process_invoice
+    run_id = save_result_to_json(store_record)
+  File "C:\Users\RT\OneDrive - RandomTrees\Desktop\V8.1\ETRMV5\main.py", line 117, in save_result_to_json
+    store = json.load(f)
+  File "C:\Users\RT\anaconda3\envs\autogen_env\lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+  File "C:\Users\RT\anaconda3\envs\autogen_env\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\RT\anaconda3\envs\autogen_env\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\RT\anaconda3\envs\autogen_env\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

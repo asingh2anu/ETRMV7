@@ -1,0 +1,207 @@
+{
+  "ok": false,
+  "file": "124287-6100727083.PDF",
+  "issues": [
+    {
+      "field": "Product",
+      "extracted": null,
+      "actual": "RD99C",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "ProductName",
+      "extracted": null,
+      "actual": "RD99C",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "Shipper",
+      "extracted": null,
+      "actual": "CALUMET REFINING, LLC",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "BillOfLadingDate",
+      "extracted": null,
+      "actual": "2025-06-07 00:00:00",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "MOT",
+      "extracted": null,
+      "actual": "Rail Car",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "ModeOfTransport",
+      "extracted": null,
+      "actual": "Rail Car",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "Ship To",
+      "extracted": null,
+      "actual": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "similarity": 0,
+      "reason": "missing_extraction"
+    },
+    {
+      "field": "UNNumber",
+      "extracted": "0001 TILX354166 677334 333 331 335",
+      "actual": "UN1234",
+      "similarity": 0,
+      "reason": "pattern_mismatch"
+    },
+    {
+      "field": "HazardClass",
+      "extracted": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+      "actual": "Class3",
+      "similarity": 0,
+      "reason": "pattern_mismatch"
+    },
+    {
+      "field": "ShipperNameAddress",
+      "extracted": "CALUMET REFINING, LLC",
+      "actual": "address-like",
+      "similarity": 0,
+      "reason": "weak_address_signal"
+    }
+  ],
+  "matches": [
+    {
+      "field": "Origin",
+      "extracted": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+      "actual": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "fuzzy_address"
+    },
+    {
+      "field": "Destination",
+      "extracted": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "actual": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "fuzzy_address"
+    },
+    {
+      "field": "ShipperNameAddress",
+      "extracted": "CALUMET REFINING, LLC",
+      "actual": "CALUMET REFINING, LLC",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "fuzzy_address"
+    },
+    {
+      "field": "ShippersBOLNo",
+      "extracted": "6100727083",
+      "actual": 6100727083,
+      "similarity": 100,
+      "pass": true,
+      "strategy": "exact_id"
+    },
+    {
+      "field": "ShippersBOLNo",
+      "extracted": "6100727083",
+      "actual": null,
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_id_length"
+    },
+    {
+      "field": "ShippersBOLNo",
+      "extracted": "6100727083",
+      "actual": "124287-6100727083.PDF",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_filename_contains_id"
+    },
+    {
+      "field": "BillOfLadingDate",
+      "extracted": null,
+      "actual": null,
+      "similarity": 100,
+      "pass": false,
+      "strategy": "rule_date_missing"
+    },
+    {
+      "field": "LoadDate",
+      "extracted": "06-07-2025",
+      "actual": null,
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_date_plausible"
+    },
+    {
+      "field": "UNNumber",
+      "extracted": "0001 TILX354166 677334 333 331 335",
+      "actual": "UN1234",
+      "similarity": 100,
+      "pass": false,
+      "strategy": "rule_pattern"
+    },
+    {
+      "field": "HazardClass",
+      "extracted": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+      "actual": "Class3",
+      "similarity": 100,
+      "pass": false,
+      "strategy": "rule_pattern"
+    },
+    {
+      "field": "Origin",
+      "extracted": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+      "actual": "address-like",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_address_heuristic"
+    },
+    {
+      "field": "Destination",
+      "extracted": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "actual": "address-like",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_address_heuristic"
+    },
+    {
+      "field": "ConsigneeNameAddress",
+      "extracted": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+      "actual": "address-like",
+      "similarity": 100,
+      "pass": true,
+      "strategy": "rule_address_heuristic"
+    },
+    {
+      "field": "ShipperNameAddress",
+      "extracted": "CALUMET REFINING, LLC",
+      "actual": "address-like",
+      "similarity": 100,
+      "pass": false,
+      "strategy": "rule_address_heuristic"
+    }
+  ],
+  "status": {
+    "ready": true,
+    "path": "C:\\Users\\RT\\OneDrive - RandomTrees\\Desktop\\ETRMversion2\\data\\ETRM_Actual vs Extracted values 1.xlsx",
+    "sheet": null,
+    "rows": 14,
+    "columns": [
+      "FileName",
+      "Actual Product",
+      "Actual Origin",
+      "Actual Destination",
+      "Actual Shipper",
+      "Actual BOL number",
+      "Actual BOL Date",
+      "Actual MOT",
+      "Actual Ship to"
+    ]
+  }
+}

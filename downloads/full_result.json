@@ -1,0 +1,775 @@
+[
+  {
+    "filename": "124298-044996SH.pdf",
+    "template_info": {
+      "template": "BOL",
+      "quality_score": 100.0,
+      "low_quality": false,
+      "available_fields": {
+        "Top 10": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ],
+        "Top 30": [
+          "CarrierName",
+          "CarrierSCAC",
+          "SealNumber",
+          "ContainerNumber",
+          "NetGallons",
+          "GrossGallons",
+          "BillTo",
+          "Notes",
+          "DriverName",
+          "DriverLicense",
+          "VehicleNumber",
+          "BatchNumber",
+          "Terminal",
+          "ModeOfTransport",
+          "InvoiceNumber",
+          "ShippingDate",
+          "ArrivalDate",
+          "BillOfLadingDate",
+          "UNHazmatCode",
+          "FreightTerm",
+          "Temperature",
+          "Gravity",
+          "DocumentRefNumber",
+          "State",
+          "DestinationState",
+          "OriginState",
+          "TaxInfo",
+          "Country",
+          "CommodityCode",
+          "HazmatInformation"
+        ]
+      },
+      "keyword_matches": {
+        "Terminal": [],
+        "BOL": [
+          "Bill",
+          "Lading",
+          "Origin",
+          "Destination",
+          "Consignee",
+          "Shipper"
+        ],
+        "ETRM": [
+          "Commodity",
+          "Contract"
+        ]
+      },
+      "scores": {
+        "Terminal": 0,
+        "BOL": 6,
+        "ETRM": 2
+      },
+      "error": null
+    },
+    "field_agent": {
+      "fields": {
+        "count": 10,
+        "fields": [
+          "ShippersBOLNo",
+          "LoadDate",
+          "Origin",
+          "Destination",
+          "ProductDetails",
+          "UNNumber",
+          "HazardClass",
+          "ConsigneeNameAddress",
+          "ShipperNameAddress",
+          "PurchaseOrderNumber"
+        ]
+      },
+      "synonyms": {
+        "ShippersBOLNo": {
+          "top_3": [
+            {
+              "value": "bill of lading number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "bol no",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "freight bill number",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "bill of lading number",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "LoadDate": {
+          "top_3": [
+            {
+              "value": "shipping date",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dispatch date",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "pickup date",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "shipping date",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "Origin": {
+          "top_3": [
+            {
+              "value": "source location",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "point of origin",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "departure point",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "source location",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "Destination": {
+          "top_3": [
+            {
+              "value": "end location",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "drop point",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "to location",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "end location",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ProductDetails": {
+          "top_3": [
+            {
+              "value": "product description",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "cargo description",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "item details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "product description",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "UNNumber": {
+          "top_3": [
+            {
+              "value": "un id",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "hazmat number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dangerous goods code",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "un id",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "HazardClass": {
+          "top_3": [
+            {
+              "value": "hazard category",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dangerous goods class",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "dg class",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "hazard category",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ConsigneeNameAddress": {
+          "top_3": [
+            {
+              "value": "receiver name",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "delivery address",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "consignee details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "receiver name",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "ShipperNameAddress": {
+          "top_3": [
+            {
+              "value": "sender name",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "shipping address",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "shipper details",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "sender name",
+          "final_score": 1.0,
+          "technique": "JSON"
+        },
+        "PurchaseOrderNumber": {
+          "top_3": [
+            {
+              "value": "po number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "purchase ref number",
+              "score": 1.0,
+              "technique": "JSON"
+            },
+            {
+              "value": "purchase id",
+              "score": 1.0,
+              "technique": "JSON"
+            }
+          ],
+          "final_choice": "po number",
+          "final_score": 1.0,
+          "technique": "JSON"
+        }
+      }
+    },
+    "extraction_result": {
+      "pdf": "124298-044996SH.pdf",
+      "extracted_data": [
+        {
+          "Field": "Shipper",
+          "OriginalField": "ShippersBOLNo",
+          "Value": "Consignee Shipper",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched",
+          "AbbreviationExpanded": "Consignee Shipper",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "LoadDate",
+          "OriginalField": "LoadDate",
+          "Value": "SHQX 051719 Outage Gross Loaded Loaded",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "SHQX 051719 Outage Gross Loaded Loaded"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match",
+          "AbbreviationExpanded": "SHQX 051719 Outage Gross Loaded Loaded",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "Origin",
+          "OriginalField": "Origin",
+          "Value": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "Destination:NANTICOKE, ON Origin:SARNIA, ON"
+            },
+            {
+              "agent": "ImageAgent",
+              "confidence": 0.82,
+              "value": "SARNIA, ON"
+            }
+          ],
+          "AutoCorrectionConfidence": 1.0,
+          "Note": "Fuzzy-matched",
+          "AbbreviationExpanded": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "Destination",
+          "OriginalField": "Destination",
+          "Value": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "Destination:NANTICOKE, ON Origin:SARNIA, ON"
+            },
+            {
+              "agent": "ImageAgent",
+              "confidence": 0.82,
+              "value": "NANTICOKE, ON"
+            }
+          ],
+          "AutoCorrectionConfidence": 1.0,
+          "Note": "Fuzzy-matched",
+          "AbbreviationExpanded": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "Product",
+          "OriginalField": "ProductDetails",
+          "Value": "described, packaged, marked and labeled, and are in proper condition",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "described, packaged, marked and labeled, and are in proper condition"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched",
+          "AbbreviationExpanded": "described, packaged, marked and labeled, and are in proper condition",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "UNNumber",
+          "OriginalField": "UNNumber",
+          "Value": "UN1075// LIQUEFIED PETROLEUM GAS//2.1//",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "UN1075// LIQUEFIED PETROLEUM GAS//2.1//"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match",
+          "AbbreviationExpanded": "UN1075// LIQUEFIED PETROLEUM GAS//2.1//",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "HazardClass",
+          "OriginalField": "HazardClass",
+          "Value": "described, packaged, marked and labeled, and are in proper condition",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "described, packaged, marked and labeled, and are in proper condition"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match",
+          "AbbreviationExpanded": "described, packaged, marked and labeled, and are in proper condition",
+          "ValidationStatus": "unchecked"
+        },
+        {
+          "Field": "ConsigneeNameAddress",
+          "OriginalField": "ConsigneeNameAddress",
+          "Value": "Consignee Shipper",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match",
+          "AbbreviationExpanded": "Consignee Shipper",
+          "ValidationStatus": "valid"
+        },
+        {
+          "Field": "Shipper",
+          "OriginalField": "ShipperNameAddress",
+          "Value": "Consignee Shipper",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "Consignee Shipper"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.9,
+          "Note": "Fuzzy-matched",
+          "AbbreviationExpanded": "Consignee Shipper",
+          "ValidationStatus": "valid"
+        },
+        {
+          "Field": "PurchaseOrderNumber",
+          "OriginalField": "PurchaseOrderNumber",
+          "Value": "SALES CONTRACT NUMBER - IMP00063PS",
+          "Agent": "text agent",
+          "Confidence": 0.9,
+          "AllAgents": [
+            {
+              "agent": "text agent",
+              "confidence": 0.9,
+              "value": "SALES CONTRACT NUMBER - IMP00063PS"
+            }
+          ],
+          "AutoCorrectionConfidence": 0.0,
+          "Note": "No high-confidence match",
+          "AbbreviationExpanded": "SALES CONTRACT NUMBER - IMP00063PS",
+          "ValidationStatus": "unchecked"
+        }
+      ],
+      "status": [
+        "TableAgent extracted: N/A",
+        "ImageAgent extracted: Origin, Destination"
+      ],
+      "errors": [
+        "TableError: too many values to unpack (expected 2)"
+      ]
+    },
+    "abbreviation_results": [
+      {
+        "term": "Shipper",
+        "abbreviation_data": {
+          "term": "Shipper",
+          "local_synonyms": [],
+          "llm_expansion": "A \"shipper\" is a colloquial term used to describe someone who enthusiastically supports and promotes a romantic relationship between two characters, usually in fiction, such as TV shows, movies, books, or fanfictions. Shipper culture often involves creating and sharing fan content, like art, stories, or videos, that explores the hypothetical romance between the characters.\n\nHere are some common synonyms for \"shipper\":\n\n1. Fanpairer: A combination of \"fan\" and \"pair,\" emphasizing the supporter's enthusiasm for a specific pairing.\n2. Pairer: Similar to shipper, but with a focus on the pair of characters rather than the act of shipping.\n3. Pinner: Short for \"shipping inner,\" implying an intense emotional investment in the fictional couple.\n4. Stan: Derived from the phrase \"I stan [character name],\" meaning a die-hard fan who passionately supports and advocates for their favorite character or pairing.\n5. Squeeer: A playful term that captures the excitement and enthusiasm of a shipper when discussing their favorite fictional romance.\n\nKeep in mind that these terms are informal and primarily used within online communities, social media, and fandom circles."
+        }
+      },
+      {
+        "term": "LoadDate",
+        "abbreviation_data": {
+          "term": "LoadDate",
+          "local_synonyms": [],
+          "llm_expansion": "**What is LoadDate?**\n\nIn data analysis, a \"Load Date\" (also known as \"Loaded On\" or \"Entry Date\") is the date and time when a dataset, file, or record was loaded into a system, database, or data warehouse. It's often used to track when new data was added, updated, or modified.\n\nThe LoadDate can be used in various applications, such as:\n\n1. Data integration: To keep track of when different datasets were merged or combined.\n2. Data quality control: To identify when data was last updated or refreshed.\n3. Auditing and compliance: To maintain a record of when sensitive data was accessed or modified.\n\n**Common Synonyms**\n\nHere are some common synonyms for LoadDate:\n\n1. **Loaded On**: The date and time when the data was loaded into the system.\n2. **Entry Date**: The date and time when the data was initially entered or created.\n3. **Received Date**: The date and time when the data was received from an external source, such as a file transfer.\n4. **Updated On**: The date and time when the data was last updated or modified.\n5. **Modified Date**: Similar to Updated On, but may include changes made at the same timestamp.\n6. **Ingestion Date**: The date and time when the data was ingested into a system or pipeline.\n\nThese terms might vary depending on the specific context, industry, or organization. However, they all generally refer to the date and time when new or updated data was introduced into a system."
+        }
+      },
+      {
+        "term": "Origin",
+        "abbreviation_data": {
+          "term": "Origin",
+          "local_synonyms": [
+            "ancestry",
+            "beginning",
+            "blood",
+            "blood line",
+            "bloodline",
+            "descent",
+            "extraction",
+            "inception",
+            "line",
+            "line of descent",
+            "lineage",
+            "origination",
+            "parentage",
+            "pedigree",
+            "root",
+            "rootage",
+            "source",
+            "stemma",
+            "stock"
+          ],
+          "llm_expansion": "The term \"origin\" refers to the beginning or source of something, such as a place, event, idea, or thing. It can also refer to the earliest stage or phase of development or existence.\n\nHere are some common synonyms for the word \"origin\":\n\n1. Beginning: This synonym emphasizes the initial point in time or space where something starts.\nExample: The beginning of human civilization dates back thousands of years.\n2. Source: This term highlights the starting point or origin of a particular entity, idea, or phenomenon.\nExample: The source of the river is located in the mountains.\n3. Root: This synonym suggests that the origin is the fundamental or underlying cause of something.\nExample: The root of the problem lies in the company's outdated technology.\n4. Genesis: This term specifically refers to the beginning or creation of something, often with a sense of primordial or ancient origins.\nExample: The genesis of life on Earth is still a mystery to scientists.\n5. Provenance: This synonym emphasizes the history or background of an object, person, or idea, often highlighting its origin and development over time.\nExample: The provenance of the painting reveals it was created by a famous artist in the 19th century.\n6. Antecedent: This term refers to something that exists before or precedes another event, phenomenon, or entity.\nExample: The antecedent conditions for a successful business include strong marketing and a solid plan.\n7. Inception: This synonym emphasizes the starting point or initial stage of something's development or existence.\nExample: The inception of the project was marked by a series of brainstorming sessions with key stakeholders.\n\nThese synonyms can be used interchangeably depending on the context in which they are applied, but each has its own unique connotation and nuance."
+        }
+      },
+      {
+        "term": "Destination",
+        "abbreviation_data": {
+          "term": "Destination",
+          "local_synonyms": [
+            "address",
+            "finish",
+            "goal",
+            "name and address",
+            "terminus"
+          ],
+          "llm_expansion": "A destination is a place or location that one travels to, often for leisure, business, or adventure. It can also refer to a specific point or endpoint that someone is striving to reach.\n\nCommon synonyms for \"destination\" include:\n\n1. Goal: A desired outcome or end-point.\n2. Target: A specific objective or focus.\n3. Objective: A goal or aim that one is trying to achieve.\n4. Endpoint: The final point of a journey, trip, or process.\n5. Endplace: A location where something ends or terminates.\n6. Terminal: A place where a journey or process ends.\n7. Finish line: A metaphorical endpoint, often used in competitive events.\n8. Goalpost: A specific target or objective that one is striving to reach.\n9. Point of arrival: The final point at which someone or something arrives.\n10. Terminus: A Latin term meaning \"end\" or \"endpoint\", often used in a formal or technical context.\n\nThese words all generally convey the idea of a specific place or point that one is heading towards, whether it's a physical location, a metaphorical endpoint, or a target to be achieved."
+        }
+      },
+      {
+        "term": "Product",
+        "abbreviation_data": {
+          "term": "Product",
+          "local_synonyms": [
+            "Cartesian product",
+            "intersection",
+            "mathematical product",
+            "merchandise",
+            "production",
+            "ware"
+          ],
+          "llm_expansion": "The term \"product\" refers to a tangible or intangible item that is created or produced by an organization, individual, or process. It can be a physical good, a service, an experience, or even an idea. In general, a product is something that meets the needs or wants of customers, users, or clients.\n\nHere are some common synonyms for the term \"product\":\n\n1. Good: A tangible item or commodity.\n2. Commodity: A raw material or a consumable good.\n3. Item: A single unit or thing.\n4. Wares: Goods or merchandise sold by an individual or organization.\n5. Merchandise: Goods or products offered for sale, especially in a retail setting.\n6. Thing: An object, substance, or concept that is tangible or intangible.\n7. Entity: A thing or entity that exists independently or has its own identity.\n8. Offering: Something that is provided or presented to meet the needs of others.\n9. Service: An intangible item or benefit that is delivered to customers.\n10. Solution: A product or service that solves a problem or meets a need.\n\nExamples of products include:\n\n* Physical goods: cars, phones, clothes\n* Services: haircuts, consulting services, online courses\n* Experiences: concerts, travel packages, amusement park tickets\n* Ideas: software, books, patents\n\nNote that while these terms are synonyms for \"product,\" they may have slightly different connotations or nuances depending on the context in which they are used."
+        }
+      },
+      {
+        "term": "UNNumber",
+        "abbreviation_data": {
+          "term": "UNNumber",
+          "local_synonyms": [],
+          "llm_expansion": "A great question!\n\nAn \"UNNumber\" is a unique identifier assigned by the United Nations (UN) to a specific international organization, treaty, or agreement. It's a standardized way to refer to these entities, making it easier for governments, organizations, and researchers to identify and communicate about them.\n\nHere are some common synonyms for UNNumber:\n\n1. **Treaty Number**: This refers specifically to the number assigned by the UN to a particular treaty or international agreement.\n2. **Organizational Number**: This term is used when referring to the unique identifier assigned to an international organization, such as a specialized agency or program of the UN.\n3. **Document Number**: This term is often used interchangeably with \"Treaty Number\" and refers to the unique identifier assigned by the UN to a specific document, such as a resolution or declaration.\n\nExamples of UNNumbers include:\n\n* Treaty No. 12345 (e.g., the Kyoto Protocol)\n* Organizational No. 0001 (e.g., the United Nations Children's Fund (UNICEF))\n* Document No. A/RES/1234 (e.g., a United Nations General Assembly resolution)\n\nThese unique identifiers facilitate searches, references, and citations in international law, diplomacy, and research."
+        }
+      },
+      {
+        "term": "HazardClass",
+        "abbreviation_data": {
+          "term": "HazardClass",
+          "local_synonyms": [],
+          "llm_expansion": "A Hazard Class is a classification system used to categorize hazardous materials (hazmat) based on their physical and chemical properties, reactivity, and potential hazards. The term \"Hazard Class\" is often used interchangeably with other terms that refer to the same concept. Here are some common synonyms:\n\n1. **Hazmat Class**: This term is widely used in industries and regulations related to hazardous materials.\n2. **UN Class**: The United Nations (UN) uses a similar classification system, known as the UN Proper Shipping Name, which categorizes hazmats based on their hazard characteristics.\n3. **NFPA 704 Class**: The National Fire Protection Association (NFPA) uses a four-part rating system (health, flammability, instability, and special hazards) to classify hazardous materials.\n4. **OSHA Hazardous Materials Classification**: The Occupational Safety and Health Administration (OSHA) also has its own classification system for hazmats, which is similar to the UN Class.\n5. **DOT Hazmat Class**: The United States Department of Transportation's (DOT) Pipeline and Hazardous Materials Safety Administration (PHMSA) uses a similar classification system, known as the Hazardous Materials Table.\n\nCommon synonyms for \"Hazard Class\" include:\n\n* Hazmat class\n* UN class\n* NFPA 704 class\n* OSHA hazardous materials classification\n* DOT hazmat class\n\nThese terms all refer to the same concept: categorizing hazardous materials based on their characteristics and potential hazards."
+        }
+      },
+      {
+        "term": "ConsigneeNameAddress",
+        "abbreviation_data": {
+          "term": "ConsigneeNameAddress",
+          "local_synonyms": [],
+          "llm_expansion": "A technical question!\n\n`ConsigneeNameAddress` is a field in logistics and transportation industries that refers to the name and address of the recipient or buyer of goods, often in international trade.\n\nIn other words, it's the destination information for a shipment, including:\n\n1. **Consignee**: The person or organization receiving the goods.\n2. **Name**: The consignee's full name or company name.\n3. **Address**: The physical address where the goods will be delivered.\n\nCommon synonyms for `ConsigneeNameAddress` include:\n\n* Ship-to information\n* Delivery address\n* Recipient's information\n* Receiver's details\n* Destination information\n* Shipping address\n\nThese terms are often used interchangeably in trade documentation, such as commercial invoices, bills of lading, and customs forms."
+        }
+      },
+      {
+        "term": "Shipper",
+        "abbreviation_data": {
+          "term": "Shipper",
+          "local_synonyms": [],
+          "llm_expansion": "The thrill of fandom!\n\nA \"shipper\" is a fan who enthusiastically supports or advocates for a romantic relationship between two characters, often in a book, TV show, movie, anime, manga, or video game. Shippers typically feel strongly attached to the couple and enjoy seeing them together, sometimes even imagining their own scenarios or storylines.\n\nCommon synonyms for \"shipper\" include:\n\n1. **Pimp**: A playful term used to describe someone who enthusiastically supports a particular ship.\n2. **Squisher**: Similar to a shipper, but often implies a stronger emotional investment in the couple.\n3. **Couple enthusiast**: A more straightforward term that conveys a fan's excitement and interest in a specific pair of characters.\n4. **Romantic fan**: Encompasses fans who enjoy the romantic aspects of a story or series, including those who ship certain couples.\n5. **Fanfic author**: While not always exclusively shippers, fanfiction authors often create stories featuring their favorite ships, which can be a form of shipping in itself.\n6. **Fangirl/Fanboy**: A broader term that refers to enthusiastic fans of any aspect of a particular franchise, including characters, couples, or relationships.\n\nRemember, being a shipper is all about having fun and sharing passion for your favorite stories and characters with others!"
+        }
+      },
+      {
+        "term": "PurchaseOrderNumber",
+        "abbreviation_data": {
+          "term": "PurchaseOrderNumber",
+          "local_synonyms": [],
+          "llm_expansion": "A Purchase Order Number (PON) is a unique identifier assigned to a purchase order by an organization, typically a business or government entity. It serves as a reference number for tracking and managing orders placed with suppliers or vendors. The PON usually includes information such as the date, order type, and other relevant details.\n\nCommon synonyms for Purchase Order Number include:\n\n1. PO Number\n2. Order Reference Number (ORN)\n3. Procurement Order Number (PNO)\n4. Invoice Number (IN)\n5. Requisition Number (RN)\n6. Request for Quotation (RFQ) Number\n7. Bid Number\n8. Quote Number\n9. Purchase Request Number (PRN)\n10. Supplier Order Number (SON)\n\nThese terms might be used interchangeably depending on the industry, region, or organization. However, some may have slightly different meanings or connotations:\n\n* Invoice Number often refers to the unique identifier for a specific invoice sent by a supplier.\n* Requisition Number typically applies to internal requests for goods or services within an organization.\n* RFQ and Bid Numbers are used in procurement processes to identify and track requests for quotes or bids from suppliers.\n\nIn general, Purchase Order Numbers serve as a distinct identifier for each purchase order, allowing organizations to efficiently manage their purchasing activities and maintain accurate records."
+        }
+      }
+    ],
+    "autocorrect_results": [
+      {
+        "term": "Shipper",
+        "correction": {
+          "original": "Shipper",
+          "corrected": "Shipper",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "LoadDate",
+        "correction": {
+          "original": "LoadDate",
+          "corrected": "LoadDate",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "Origin",
+        "correction": {
+          "original": "Origin",
+          "corrected": "Origin",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "Destination",
+        "correction": {
+          "original": "Destination",
+          "corrected": "Destination",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "Product",
+        "correction": {
+          "original": "Product",
+          "corrected": "Product",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "UNNumber",
+        "correction": {
+          "original": "UNNumber",
+          "corrected": "UNNumber",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "HazardClass",
+        "correction": {
+          "original": "HazardClass",
+          "corrected": "HazardClass",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "ConsigneeNameAddress",
+        "correction": {
+          "original": "ConsigneeNameAddress",
+          "corrected": "ConsigneeNameAddress",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      },
+      {
+        "term": "Shipper",
+        "correction": {
+          "original": "Shipper",
+          "corrected": "Shipper",
+          "confidence": 1.0,
+          "note": "Fuzzy-matched"
+        }
+      },
+      {
+        "term": "PurchaseOrderNumber",
+        "correction": {
+          "original": "PurchaseOrderNumber",
+          "corrected": "PurchaseOrderNumber",
+          "confidence": 0.0,
+          "note": "No high-confidence match"
+        }
+      }
+    ],
+    "validation_results": {
+      "Product": {
+        "original": "described, packaged, marked and labeled, and are in proper condition",
+        "cleaned": "described, packaged, marked and labeled, and are in proper condition",
+        "is_valid": true,
+        "error": ""
+      },
+      "Origin": {
+        "original": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "cleaned": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "is_valid": true,
+        "error": ""
+      },
+      "Destination": {
+        "original": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "cleaned": "Destination:NANTICOKE, ON Origin:SARNIA, ON",
+        "is_valid": true,
+        "error": ""
+      },
+      "Shipper": {
+        "original": "Consignee Shipper",
+        "cleaned": "Consignee Shipper",
+        "is_valid": true,
+        "error": ""
+      },
+      "BOL Number": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "BOL Date": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "MOT": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      },
+      "Ship To": {
+        "original": "",
+        "cleaned": "",
+        "is_valid": false,
+        "error": "Failed validation"
+      }
+    }
+  }
+]

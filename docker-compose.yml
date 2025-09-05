@@ -1,0 +1,44 @@
+version: "3.9"
+
+services:
+  postgresdb:
+    image: postgres:16
+    container_name: etrm-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: p4673etrmd
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: etrm-api
+    environment:
+      # <<< match your SQLAlchemy/psycopg settings >>>
+      DB_USER: postgres
+      DB_PASSWORD: p4673etrmd
+      DB_HOST: postgresdb         # <- IMPORTANT: service name
+      DB_PORT: "5432"
+      DB_NAME: postgres
+      # If you also read DATABASE_URL, you can set it explicitly:
+      # DATABASE_URL: postgresql+psycopg2://postgres:p4673etrmd@postgresdb:5432/postgres
+    depends_on:
+      postgresdb:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app  # optional for live-reload dev; remove for prod
+
+volumes:
+  pgdata:

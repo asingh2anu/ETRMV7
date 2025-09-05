@@ -1,0 +1,278 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "final": [
+        "BOL",
+        "B/L No",
+        "Bill of Lading",
+        "BOL No",
+        "BOL #",
+        "ShippersBOLNo"
+      ],
+      "sources": {
+        "manual": [
+          "BOL",
+          "B/L No",
+          "Bill of Lading",
+          "BOL No",
+          "BOL #",
+          "ShippersBOLNo"
+        ],
+        "harvested": [],
+        "transport_lexicon": [
+          "BOL",
+          "B/L No",
+          "Bill of Lading",
+          "BOL No",
+          "BOL #"
+        ],
+        "wordnet": [],
+        "spacy": [
+          "ShippersBOLNo",
+          "BOL",
+          "Bill of Lading",
+          "B/L No",
+          "BOL #",
+          "BOL No"
+        ],
+        "sbert": [
+          "ShippersBOLNo",
+          "Bill of Lading",
+          "BOL No",
+          "BOL #",
+          "BOL",
+          "B/L No"
+        ],
+        "llm": []
+      }
+    },
+    "LoadDate": {
+      "final": [
+        "LoadDate"
+      ],
+      "sources": {
+        "manual": [
+          "LoadDate"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "LoadDate"
+        ],
+        "sbert": [
+          "LoadDate"
+        ],
+        "llm": []
+      }
+    },
+    "Origin": {
+      "final": [
+        "Origin"
+      ],
+      "sources": {
+        "manual": [
+          "Origin"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "Origin"
+        ],
+        "sbert": [
+          "Origin"
+        ],
+        "llm": []
+      }
+    },
+    "Destination": {
+      "final": [
+        "Destination"
+      ],
+      "sources": {
+        "manual": [
+          "Destination"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "Destination"
+        ],
+        "sbert": [
+          "Destination"
+        ],
+        "llm": []
+      }
+    },
+    "ProductDetails": {
+      "final": [
+        "Commodity",
+        "Material",
+        "Product Name",
+        "Line Item",
+        "ProductDetails"
+      ],
+      "sources": {
+        "manual": [
+          "Commodity",
+          "Material",
+          "Product Name",
+          "Line Item",
+          "ProductDetails"
+        ],
+        "harvested": [],
+        "transport_lexicon": [
+          "Commodity",
+          "Material",
+          "Product Name",
+          "Line Item"
+        ],
+        "wordnet": [],
+        "spacy": [
+          "ProductDetails",
+          "Commodity",
+          "Material",
+          "Product Name",
+          "Line Item"
+        ],
+        "sbert": [
+          "ProductDetails",
+          "Product Name",
+          "Line Item",
+          "Material",
+          "Commodity"
+        ],
+        "llm": []
+      }
+    },
+    "UNNumber": {
+      "final": [
+        "UN No",
+        "UN Code",
+        "UN ID",
+        "UNNumber"
+      ],
+      "sources": {
+        "manual": [
+          "UN No",
+          "UN Code",
+          "UN ID",
+          "UNNumber"
+        ],
+        "harvested": [],
+        "transport_lexicon": [
+          "UN No",
+          "UN Code",
+          "UN ID"
+        ],
+        "wordnet": [],
+        "spacy": [
+          "UNNumber",
+          "UN No",
+          "UN Code",
+          "UN ID"
+        ],
+        "sbert": [
+          "UNNumber",
+          "UN Code",
+          "UN ID",
+          "UN No"
+        ],
+        "llm": []
+      }
+    },
+    "HazardClass": {
+      "final": [
+        "Haz Class",
+        "Hazmat Class",
+        "HazardClass"
+      ],
+      "sources": {
+        "manual": [
+          "Haz Class",
+          "Hazmat Class",
+          "HazardClass"
+        ],
+        "harvested": [],
+        "transport_lexicon": [
+          "Haz Class",
+          "Hazmat Class"
+        ],
+        "wordnet": [],
+        "spacy": [
+          "HazardClass",
+          "Haz Class",
+          "Hazmat Class"
+        ],
+        "sbert": [
+          "HazardClass",
+          "Haz Class",
+          "Hazmat Class"
+        ],
+        "llm": []
+      }
+    },
+    "ConsigneeNameAddress": {
+      "final": [
+        "ConsigneeNameAddress"
+      ],
+      "sources": {
+        "manual": [
+          "ConsigneeNameAddress"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "ConsigneeNameAddress"
+        ],
+        "sbert": [
+          "ConsigneeNameAddress"
+        ],
+        "llm": []
+      }
+    },
+    "ShipperNameAddress": {
+      "final": [
+        "ShipperNameAddress"
+      ],
+      "sources": {
+        "manual": [
+          "ShipperNameAddress"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "ShipperNameAddress"
+        ],
+        "sbert": [
+          "ShipperNameAddress"
+        ],
+        "llm": []
+      }
+    },
+    "PurchaseOrderNumber": {
+      "final": [
+        "PurchaseOrderNumber"
+      ],
+      "sources": {
+        "manual": [
+          "PurchaseOrderNumber"
+        ],
+        "harvested": [],
+        "transport_lexicon": [],
+        "wordnet": [],
+        "spacy": [
+          "PurchaseOrderNumber"
+        ],
+        "sbert": [
+          "PurchaseOrderNumber"
+        ],
+        "llm": []
+      }
+    }
+  }
+}

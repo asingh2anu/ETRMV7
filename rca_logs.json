@@ -1,0 +1,79 @@
+[
+  {
+    "timestamp": "2025-08-19T11:57:55.387911",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T11:59:19.120412",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T11:59:48.403899",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T12:01:46.999251",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T12:02:05.615537",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T12:02:24.801414",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  },
+  {
+    "timestamp": "2025-08-19T12:03:41.711807",
+    "stage": "Template Mismatch",
+    "reason": "Template Mismatch",
+    "details": {
+      "details": "Expected 'BOL', got 'Invoice'",
+      "suggested_fix": "Review template detection rules."
+    },
+    "run_id": null,
+    "pdf_id": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "feedback": "incorrect",
+        "type": "negative"
+    },
+    {
+        "feedback": "bad",
+        "type": "negative"
+    },
+    {
+        "feedback": "incorrect load date it should be in format of dd/mm/yyyy format",
+        "type": "negative"
+    },
+    {
+        "feedback": "load date is incorrect it should in formt dd/mm/yyyy",
+        "type": "negative"
+    },
+    {
+        "feedback": "product is incorrect",
+        "type": "negative"
+    },
+    {
+        "feedback": "product name is not correct",
+        "type": "negative"
+    },
+    {
+        "feedback": "its date is not in correct format ",
+        "type": "negative"
+    },
+    {
+        "feedback": "product  name is accurate",
+        "type": "positive"
+    },
+    {
+        "feedback": "product name is not correct",
+        "type": "negative"
+    }
+]

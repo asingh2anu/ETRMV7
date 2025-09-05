@@ -1,0 +1,68 @@
+{
+  "BOL": {
+    "ShippersBOLNo": {
+      "final": [
+        "BOL",
+        "B/L No",
+        "Bill of Lading",
+        "BOL No",
+        "BOL #",
+        "ShippersBOLNo"
+      ]
+    },
+    "LoadDate": {
+      "final": [
+        "LoadDate"
+      ]
+    },
+    "Origin": {
+      "final": [
+        "Origin"
+      ]
+    },
+    "Destination": {
+      "final": [
+        "Destination"
+      ]
+    },
+    "ProductDetails": {
+      "final": [
+        "Commodity",
+        "Material",
+        "Product Name",
+        "Line Item",
+        "ProductDetails"
+      ]
+    },
+    "UNNumber": {
+      "final": [
+        "UN No",
+        "UN Code",
+        "UN ID",
+        "UNNumber"
+      ]
+    },
+    "HazardClass": {
+      "final": [
+        "Haz Class",
+        "Hazmat Class",
+        "HazardClass"
+      ]
+    },
+    "ConsigneeNameAddress": {
+      "final": [
+        "ConsigneeNameAddress"
+      ]
+    },
+    "ShipperNameAddress": {
+      "final": [
+        "ShipperNameAddress"
+      ]
+    },
+    "PurchaseOrderNumber": {
+      "final": [
+        "PurchaseOrderNumber"
+      ]
+    }
+  }
+}

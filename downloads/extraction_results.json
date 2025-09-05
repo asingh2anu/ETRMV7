@@ -1,0 +1,73 @@
+{
+  "status": "success",
+  "filename": "124287-6100727083.PDF",
+  "template": "BOL",
+  "selected_fields": [
+    "ShippersBOLNo",
+    "LoadDate",
+    "Origin",
+    "Destination",
+    "ProductDetails",
+    "UNNumber",
+    "HazardClass",
+    "ConsigneeNameAddress",
+    "ShipperNameAddress",
+    "PurchaseOrderNumber"
+  ],
+  "extraction_results": {
+    "filename": "124287-6100727083.PDF",
+    "template": "BOL",
+    "extracted_data": {
+      "ShippersBOLNo": {
+        "value": "6100727083",
+        "source": "extraction",
+        "original": "6100727083"
+      },
+      "LoadDate": {
+        "value": "06-07-2025",
+        "source": "extraction",
+        "original": "06-07-2025"
+      },
+      "Origin": {
+        "value": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA",
+        "source": "extraction",
+        "original": "CALUMET REFINING, LLC 1900 10TH STREET N.E. GREAT FALLS MT 59404-1955 USA"
+      },
+      "Destination": {
+        "value": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+        "source": "extraction",
+        "original": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA"
+      },
+      "ProductDetails": {
+        "value": "described, packaged, marked and transportation of this commodity",
+        "source": "extraction",
+        "original": "described, packaged, marked and transportation of this commodity"
+      },
+      "UNNumber": {
+        "value": "0001 TILX354166 677334 333 331 335",
+        "source": "extraction",
+        "original": "0001 TILX354166 677334 333 331 335"
+      },
+      "HazardClass": {
+        "value": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||",
+        "source": "extraction",
+        "original": "Hazmat Info : UN1202,DIESEL FUEL,Class3,PG|||"
+      },
+      "ConsigneeNameAddress": {
+        "value": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA",
+        "source": "extraction",
+        "original": "SHELL TRADING US COMPANY 201 KENSINGTON AVE BURNABY BC V5B 4B2 CANADA"
+      },
+      "ShipperNameAddress": {
+        "value": "CALUMET REFINING, LLC",
+        "source": "extraction",
+        "original": "CALUMET REFINING, LLC"
+      },
+      "PurchaseOrderNumber": {
+        "value": "Delivery Number",
+        "source": "extraction",
+        "original": "Delivery Number"
+      }
+    }
+  }
+}
